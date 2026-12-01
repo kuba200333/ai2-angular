@@ -1,0 +1,14 @@
+.form-row {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  margin-bottom: 10px;
+  align-items: center;
+}
+.address {
+  background-color: #f0f0f0;
+  padding: 10px;
+  margin: 10px 0;
+}
+button {
+  padding: 5px 40px;
+}

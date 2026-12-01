@@ -1,0 +1,12 @@
+li {
+  margin-bottom: 8px;
+}
+button.delete {
+  margin-left: 10px;
+  color: red;
+  background-color: white;
+  border: 1px solid red;
+  border-radius: 4px;
+  padding: 2px 6px;
+  cursor: pointer;
+}

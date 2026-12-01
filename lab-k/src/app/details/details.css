@@ -1,0 +1,22 @@
+.person {
+  border: 1px solid black;
+  background-color: white;
+  max-width: 350px;
+  margin-top: 20px;
+}
+.person h2 {
+  padding: 15px 15px 0 15px;
+}
+dl {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 5px;
+  padding: 15px;
+  margin: 0;
+}
+dl.address {
+  background-color: #f0f0f0;
+}
+dd {
+  margin: 0;
+}
