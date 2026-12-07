@@ -1,0 +1,36 @@
+### 1 GET lista zadań
+GET http://localhost:54621/todos
+Accept: application/json
+
+### 2 POST nowe zadanie
+POST http://localhost:54621/todos
+Content-Type: application/json
+
+{
+  "title": "First Task",
+  "deadline": "2030-01-01",
+  "completed": false,
+  "archived": false
+}
+
+### 3 PUT zmiana statusu na skończone
+PUT http://localhost:54621/todos/0e9iHASLb7Q
+Content-Type: application/json
+
+{
+  "title": "First Task",
+  "deadline": "2030-01-01",
+  "completed": true,
+  "archived": false
+}
+
+### 4 PUT zmiana statusu na zarchiwizowane
+PUT http://localhost:54621/todos/0e9iHASLb7Q
+Content-Type: application/json
+
+{
+  "title": "First Task",
+  "deadline": "2030-01-01",
+  "completed": true,
+  "archived": true
+}
